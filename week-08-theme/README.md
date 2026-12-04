@@ -1,4 +1,4 @@
-# Week 7 – Theme Lab
+# Week 8 – Theme Lab
 
 ## Designbrief
 

@@ -1,4 +1,4 @@
-# Week 5 – Navigation Lab
+# Week 6 – Navigation Lab
 
 ## Designbrief
 

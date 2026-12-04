@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Button Lab | Component Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <!-- TODO: Voeg hier de Play CDN voor Tailwind CSS v4 toe. -->
   </head>
   <body>
@@ -11,16 +12,16 @@
       <h1>Knoppen voor Stap</h1>
       <!-- TODO: Geef de drie knoppen genoeg ruimte binnen hun randen en kies
            een gedeelde hoekvorm en een leesbaar tekstgewicht. -->
-      <div>
+      <div class=" flex justify-around">
         <!-- TODO: Laat de hoofdactie als eerste opvallen door het verschil
              tussen de tekstkleur en de achtergrond. -->
-        <button type="button">Start wandeling</button>
+        <button type="button" class="bg-purple-900 text-white px-4 py-2 font-semibold rounded-lg">Start wandeling</button>
 
         <!-- TODO: Geef de tweede actie een rustiger uiterlijk met een zichtbare rand. -->
-        <button type="button">Bekijk route</button>
+        <button type="button" class="bg-blue-200 px-4 py-2 font-semibold rounded-lg">Bekijk route</button>
 
         <!-- TODO: Geef de verwijderactie een waarschuwende uitstraling die bij de set past. -->
-        <button type="button">Verwijder route</button>
+        <button type="button" class="bg-red-400 text-red-950 px-4 py-2 rounded-lg font-semiblod">Verwijder route</button>
       </div>
     </main>
   </body>

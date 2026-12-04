@@ -1,6 +1,6 @@
 # Tailwind CSS – Component Lab
 
-In deze cursus voor tweedejaars Software Development (mbo 4) leer je zelfstandig interfaces ontwerpen en bouwen met Tailwind CSS v4. Je bouwt in negen lessen van 90 minuten voort op je kennis van HTML, CSS, Flexbox en responsive design. Per les heb je ongeveer 40 minuten voor de praktijkopdracht.
+In deze cursus voor tweedejaars Software Development (mbo 4) leer je zelfstandig interfaces ontwerpen en bouwen met Tailwind CSS v4. Je bouwt in acht lessen van 90 minuten voort op je kennis van HTML, CSS, Flexbox en responsive design. Per les heb je ongeveer 40 minuten voor de praktijkopdracht.
 
 ## Leerdoelen
 
@@ -14,15 +14,14 @@ In deze cursus voor tweedejaars Software Development (mbo 4) leer je zelfstandig
 
 | Week | Lab | Je ontwerpt |
 | --- | --- | --- |
-| 1 | [Button Lab](week-01-button/) | Drie knopvarianten |
-| 2 | [Card Lab](week-02-card/) | Een festivalkaart |
-| 3 | [Music Player Lab](week-03-music-player/) | Een compacte muziekspeler |
-| 4 | [Product Lab](week-04-product/) | Drie streetwearkaarten |
-| 5 | [Navigation Lab](week-05-navigation/) | Een responsive reisheader |
-| 6 | [Form Lab](week-06-form/) | Een inlogformulier met interactiestates |
-| 7 | [Theme Lab](week-07-theme/) | Een weerwidget in light en dark mode |
-| 8 | [Final Design Challenge](week-08-09-final-challenge/#week-8--ontwerpen-en-starten) | Een eigen ontwerp en de eerste versie |
-| 9 | [Final Design Challenge](week-08-09-final-challenge/#week-9--afronden-en-aftekenen) | De geteste interface en demonstratie |
+| 2 | [Button Lab](week-02-button/) | Drie knopvarianten |
+| 3 | [Card Lab](week-03-card/) | Een festivalkaart |
+| 4 | [Music Player Lab](week-04-music-player/) | Een compacte muziekspeler |
+| 5 | [Product Lab](week-05-product/) | Drie streetwearkaarten |
+| 6 | [Navigation Lab](week-06-navigation/) | Een responsive reisheader |
+| 7 | [Form Lab](week-07-form/) | Een inlogformulier met interactiestates |
+| 8 | [Theme Lab](week-08-theme/) | Een weerwidget in light en dark mode |
+| 9 | [Final Design Challenge](week-09-final-challenge/) | Eén compacte kaart met één actie |
 
 ## Aan de slag
 

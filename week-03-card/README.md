@@ -1,4 +1,4 @@
-# Week 2 – Card Lab
+# Week 3 – Card Lab
 
 ## Designbrief
 

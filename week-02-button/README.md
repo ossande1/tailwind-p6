@@ -1,4 +1,4 @@
-# Week 1 – Button Lab
+# Week 2 – Button Lab
 
 ## Designbrief
 
