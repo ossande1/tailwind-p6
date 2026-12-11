@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Card Lab | Component Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <!-- TODO: Voeg hier de Play CDN voor Tailwind CSS v4 toe. -->
   </head>
   <body>
@@ -12,19 +13,19 @@
 
       <!-- TODO: Maak de kaart herkenbaar met een rand en een schaduw.
            Geef haar ruimte ten opzichte van de rest van de pagina. -->
-      <article>
+      <article class="shadow-lg border-4 border-solid flex flex-col items-center justify-self-center p-4">
         <!-- TODO: Geef de foto een duidelijke plek en behoud haar verhouding. -->
-        <img src="assets/festival.jpg" alt="Publiek voor een verlicht festivalpodium in de schemering">
+        <img class="m-2" src="assets/festival.jpg" alt="Publiek voor een verlicht festivalpodium in de schemering">
 
         <!-- TODO: Geef de tekst ruimte tot de kaartrand en groepeer de gegevens met tussenruimte. -->
-        <div>
+        <div class="flex flex-col items-center gap-2">
           <!-- TODO: Maak de titel het sterkste tekstonderdeel en houd datum en locatie leesbaar. -->
-          <h2>Nacht aan de Kade</h2>
-          <p><time datetime="2027-06-19">Zaterdag 19 juni 2027</time></p>
-          <p>Maaskade, Rotterdam</p>
+          <h2 class="text-xl font-bold">Nacht aan de Kade</h2>
+          <p class="font-semiblod"><time datetime="2027-06-19">Zaterdag 19 juni 2027</time></p>
+          <p class="font-semiblod">Maaskade, Rotterdam</p>
 
           <!-- TODO: Geef de ticketactie een herkenbaar accent en voldoende ruimte om te klikken. -->
-          <button type="button">Bekijk tickets</button>
+          <button class="bg-blue-400 px-4 py-2 font-semiblod text-white" type="button">Bekijk tickets</button>
         </div>
       </article>
     </main>
